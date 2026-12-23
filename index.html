@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Abuela’s Tamales · Coming soon</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Abuela’s Tamales · Opens Dec 24 at 6 p.m. Pacific</title>
 <meta name="description" content="Our family cookbook opens on Christmas Eve, December 24 at 6 p.m. Pacific.">
 <meta name="theme-color" content="#faf5e9">
 <meta name="robots" content="noindex, noarchive">
@@ -13,17 +13,25 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-24 -24 48 48'%3E%3Cpath fill='%23a34429' d='M0 0C-14 -5 -9 -23 2 -22C12 -21 11 -9 3 -9C-3 -9 -5 -14 -5 -14Q-7 -6 0 0M0 0C5 -14 23 -9 22 2C21 12 9 11 9 3C9 -3 14 -5 14 -5Q6 -7 0 0M0 0C14 5 9 23 -2 22C-12 21 -11 9 -3 9C3 9 5 14 5 14Q7 6 0 0M0 0C-5 14 -23 9 -22 -2C-21 -12 -9 -11 -9 -3C-9 3 -14 5 -14 5Q-6 7 0 0Z'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abuelastamales.com/">
-<meta property="og:title" content="Abuela’s Tamales · Coming soon">
+<meta property="og:title" content="Abuela’s Tamales · Opens Dec 24 at 6 p.m. Pacific">
 <meta property="og:description" content="Join us on Christmas Eve, December 24 at 6 p.m. Pacific.">
 <meta property="og:image" content="https://abuelastamales.com/portico-share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:secure_url" content="https://abuelastamales.com/portico-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Abuela’s Tamales cookbook cover with painted doves, flowers and corn">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Abuela’s Tamales · Opens Dec 24 at 6 p.m. Pacific">
+<meta name="twitter:description" content="Join us on Christmas Eve, December 24 at 6 p.m. Pacific.">
+<meta name="twitter:image" content="https://abuelastamales.com/portico-share.jpg">
+<meta name="twitter:image:alt" content="Abuela’s Tamales cookbook cover with painted doves, flowers and corn">
 <style>
 * { box-sizing: border-box }
+html, body { background-color: #faf5e9; color-scheme: only light; min-height: 100% }
 body {
-  margin: 0; color: #1c3659; background: linear-gradient(115deg,#fbf7ee,#f7efdf);
+  background-image: linear-gradient(115deg,#fbf7ee,#f7efdf);
+  margin: 0; color: #1c3659;
   font-family: Baskerville, Georgia, serif;
 }
 main {
@@ -98,6 +106,22 @@ time { display:block; color:#564733; font:500 clamp(.91rem,1.36vw,1.4rem)/1.4 Av
   .clock { margin-top:12px; padding-top:9px }
   .clock small { font-size:.56rem; letter-spacing:.05em }
   time { font-size:.8rem }
+}
+/* Give Safari a solid paper color at both edges, including behind its controls. */
+@media (hover:none), (max-aspect-ratio:1/1) {
+  body { background-image:none }
+  main {
+    min-height:100dvh;
+    padding-left:max(4vw,env(safe-area-inset-left,0px));
+    padding-right:max(6vw,env(safe-area-inset-right,0px));
+    padding-bottom:env(safe-area-inset-bottom,0px);
+  }
+}
+@media (max-aspect-ratio:1/1) {
+  main {
+    padding-top:max(3.5svh,calc(env(safe-area-inset-top,0px) + 12px));
+    padding-inline:env(safe-area-inset-left,0px) env(safe-area-inset-right,0px);
+  }
 }
 </style>
 </head>
