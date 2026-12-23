@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Abuela’s Tamales · Coming soon</title>
-<meta name="description" content="Our family cookbook is coming soon. A place for the recipes and stories we pass down.">
+<meta name="description" content="Our family cookbook opens on Christmas Eve, December 24 at 6 p.m. Pacific.">
 <meta name="theme-color" content="#faf5e9">
 <meta name="robots" content="noindex, noarchive">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-32D8b+eDnUi12N+OlSFRW1z5R8mkaxLZM+Z4ZhC+qeU='; connect-src 'self'; img-src 'self' data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <link rel="canonical" href="https://abuelastamales.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-24 -24 48 48'%3E%3Cpath fill='%23a34429' d='M0 0C-14 -5 -9 -23 2 -22C12 -21 11 -9 3 -9C-3 -9 -5 -14 -5 -14Q-7 -6 0 0M0 0C5 -14 23 -9 22 2C21 12 9 11 9 3C9 -3 14 -5 14 -5Q6 -7 0 0M0 0C14 5 9 23 -2 22C-12 21 -11 9 -3 9C3 9 5 14 5 14Q7 6 0 0M0 0C-5 14 -23 9 -22 -2C-21 -12 -9 -11 -9 -3C-9 3 -14 5 -14 5Q-6 7 0 0Z'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abuelastamales.com/">
 <meta property="og:title" content="Abuela’s Tamales · Coming soon">
-<meta property="og:description" content="Our family cookbook, for everyone at our table.">
+<meta property="og:description" content="Join us on Christmas Eve, December 24 at 6 p.m. Pacific.">
 <meta property="og:image" content="https://abuelastamales.com/portico-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -69,6 +69,36 @@ em { display: block; color: #9c4128 }
   .eyebrow { margin: 0 }
   .soon { font-size: 1.25rem }
 }
+
+[hidden] { display:none !important }
+header { padding: 1vh 0 6svh; min-width:0 }
+h1 { font-size:min(10vw,15svh,10rem); margin-bottom:.24em }
+.soon { color:#474e33; font-style:italic }
+time { display:block; color:#564733; font:500 clamp(.91rem,1.36vw,1.4rem)/1.4 Avenir,Arial,sans-serif; margin-top:.5em }
+.clock { width:min(100%,29rem); display:grid; grid-template-columns:repeat(4,1fr); margin:clamp(16px,3svh,36px) auto 0; padding-top:clamp(12px,2svh,22px); border-top:1px solid #be9973 }
+.clock span { display:grid; gap:5px; position:relative }
+.clock span+span::before { content:""; position:absolute; top:14%; bottom:10%; left:0; width:1px; background:#dac8ac }
+.clock b { color:#9c4128; font:400 min(4.3vw,7svh,4.4rem)/1 Georgia,serif; font-variant-numeric:tabular-nums; letter-spacing:-.04em }
+.clock small { font:600 clamp(.64rem,.85vw,.88rem)/1.25 Avenir,Arial,sans-serif; color:#474e33; text-transform:uppercase; letter-spacing:.13em }
+.refresh { display:inline-block; color:#9c4128; margin-top:12px; padding:12px; font:600 1rem Avenir,Arial,sans-serif }
+@media (max-aspect-ratio:1/1), (max-width:650px) and (orientation:portrait) {
+  main { padding-top:3.5svh }
+  header { width:100%; padding:2svh 5vw 3svh }
+  h1 { font-size:min(20vw,10.8svh); margin:.12em 0 .22em }
+  .arch { height:34svh; width:min(82vw,51svh) }
+  .soon { font-size:clamp(1.35rem,3.3svh,2.3rem) }
+  time { font-size:clamp(.84rem,1.9svh,1.15rem); margin-top:.4em }
+  .clock { margin-top:2.3svh; padding-top:1.85svh; width:min(100%,25rem) }
+  .clock b { font-size:clamp(1.8rem,5.35svh,3.7rem) }
+  .clock small { font-size:clamp(.59rem,1.3svh,.81rem); letter-spacing:.09em }
+}
+@media (max-height:480px) and (orientation:landscape) {
+  main { padding-top:4svh }
+  header { padding:0 0 2svh }
+  .clock { margin-top:12px; padding-top:9px }
+  .clock small { font-size:.56rem; letter-spacing:.05em }
+  time { font-size:.8rem }
+}
 </style>
 </head>
 <body>
@@ -82,9 +112,66 @@ em { display: block; color: #9c4128 }
     </div>
     <p class="eyebrow">Our family cookbook</p>
     <h1>Abuela’s <em>Tamales</em></h1>
-    <p class="soon">Coming soon</p>
+    <p class="soon" role="status">Coming soon</p>
+    <time datetime="2026-12-24T18:00:00-08:00">December 24 · 6:00 p.m. Pacific</time>
+    <div class="clock" role="timer" aria-label="Time until the cookbook opens" aria-live="off" hidden>
+      <span><b></b><small data-unit="Day"></small></span>
+      <span><b></b><small data-unit="Hour"></small></span>
+      <span><b></b><small data-unit="Minute"></small></span>
+      <span><b></b><small data-unit="Second"></small></span>
+    </div>
+    <a class="refresh" hidden href="/?opening=check">Check for the cookbook →</a>
   </header>
   <div class="arch" aria-hidden="true"></div>
 </main>
+<script>
+(() => {
+  const launch = Date.parse(document.querySelector('time').dateTime);
+  const timer = document.querySelector('.clock');
+  const digits = timer.querySelectorAll('b');
+  const message = document.querySelector('.soon');
+  let next, checking = false;
+  async function checkOpening() {
+    if (checking || document.hidden) return;
+    checking = true;
+    try {
+      const url = new URL('/', location.origin);
+      url.searchParams.set('opening', Math.floor(Date.now()/1000));
+      const response = await fetch(url, {cache:'no-store', signal:AbortSignal.timeout(9000)});
+      if (response.ok && new DOMParser().parseFromString(await response.text(), 'text/html').querySelector('main#book')) {
+        location.replace(url);
+        return;
+      }
+    } catch {}
+    checking = false;
+    next = setTimeout(tick, 20000);
+  }
+  function tick() {
+    clearTimeout(next);
+    const left = Math.max(0, Math.ceil((launch - Date.now())/1000));
+    if (!left) {
+      timer.hidden = true;
+      message.textContent = 'Opening soon';
+      document.querySelector('.refresh').hidden = false;
+      checkOpening();
+      return;
+    }
+    const values = [Math.floor(left/86400), Math.floor(left/3600)%24, Math.floor(left/60)%60, left%60];
+    digits.forEach((el,i) => {
+      const value = String(values[i]).padStart(2,'0');
+      if (el.textContent !== value) {
+        el.textContent = value;
+        const label = el.nextElementSibling;
+        label.textContent = label.dataset.unit + (values[i] === 1 ? '' : 's');
+      }
+    });
+    timer.hidden = false;
+    next = setTimeout(tick, 1000 - Date.now()%1000 + 8);
+  }
+  document.addEventListener('visibilitychange',tick);
+  window.addEventListener('pageshow', tick);
+  tick();
+})();
+</script>
 </body>
 </html>
